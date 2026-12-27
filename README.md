@@ -1,2 +1,0 @@
-# qng
-Qaraqalpaqistan Nukus Gta
